@@ -1,21 +1,11 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "entered": true,
-  "optionSymbol": "SPXW261203C07365000",
-  "strike": 7365,
+  "optionSymbol": "SPXW261204C07300000",
+  "strike": 7300,
   "contracts": 1,
-  "entryPrice": 21.5,
-  "exitPrice": 15.6,
+  "entryPrice": 29.6,
+  "exitPrice": 21.7,
   "exitReason": "stop_loss",
-  "realizedPnl": -590,
-  "midday": {
-    "entered": true,
-    "optionSymbol": "SPXW261203C07400000",
-    "strike": 7400,
-    "contracts": 1,
-    "entryPrice": 16,
-    "exitPrice": 11.3,
-    "exitReason": "stop_loss",
-    "realizedPnl": -470
-  }
+  "realizedPnl": -790
 }

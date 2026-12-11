@@ -46,6 +46,7 @@ jobs:
           SPX_TRAIL_ARM: "1.5"
           SPX_TRAIL_PCT: "0.20"
           SPX_DAILY_RISK_LIMIT: "1000"
+          SPX_MIDDAY_ENABLED: "false" # midday slot paused 2026-12-10
         run: npx tsx main.ts
 
       - name: Commit state + trade log

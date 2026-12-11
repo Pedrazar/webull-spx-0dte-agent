@@ -85,6 +85,9 @@ const MIDDAY_MIN_HOLD_MIN = 60;
  * loss: after a -$900 morning, a full stop could still end the day near
  * -$1,500. */
 const DAILY_RISK_LIMIT = parseFloat(process.env.SPX_DAILY_RISK_LIMIT ?? "1000");
+/** Midday slot switch, paused 2026-12-10 (-$2,740 over 17 trades). Set
+ * SPX_MIDDAY_ENABLED=true to resume. Blocks new midday entries only. */
+const MIDDAY_ENABLED = process.env.SPX_MIDDAY_ENABLED === "true";
 const EXIT_BEFORE_CLOSE_MIN = 15; // 3:45pm ET on a normal day
 /** On Actions, a session started before this can't reach the EOD exit
  * inside the 6-hour runner cap (10:10 -> 15:50 is 340 min + setup). */
@@ -719,6 +722,10 @@ export async function runSession(client: WebullClient, accountId: string): Promi
  * to hold before the EOD exit, and the daily risk limit isn't hit. */
 async function runMidday(client: WebullClient, accountId: string, today: string): Promise<boolean> {
   setSlot("midday");
+  if (!MIDDAY_ENABLED) {
+    logEvent({ event: "skipped", reason: "midday_disabled", detail: "midday slot is paused (SPX_MIDDAY_ENABLED is not true)" });
+    return true;
+  }
   const exitMin = marketCloseMinutes() - EXIT_BEFORE_CLOSE_MIN;
   if (exitMin - MIDDAY_MIN < MIDDAY_MIN_HOLD_MIN) {
     logEvent({ event: "skipped", reason: "early_close", detail: `EOD exit at ${hhmm(exitMin)} ET leaves under ${MIDDAY_MIN_HOLD_MIN} min after the ${hhmm(MIDDAY_MIN)} entry` });

@@ -127,3 +127,6 @@
 {"ts":"2026-12-17T15:30:20.583Z","slot":"morning","event":"entry_filled","optionSymbol":"SPXW261217C07120000","strike":7120,"expiration":"2026-12-17","contracts":1,"entryPrice":22.5,"totalCost":2250,"underlyingPrice":7128.55,"targetStrike":7118.55,"clientOrderId":"bd949616485a44ff8b5d6e512607c1c8"}
 {"ts":"2026-12-17T17:14:04.036Z","slot":"morning","event":"exit_filled","optionSymbol":"SPXW261217C07120000","reason":"trailing_stop","contracts":1,"entryPrice":22.5,"exitPrice":44.2,"realizedPnl":2170,"pctReturn":96.44}
 {"ts":"2026-12-17T17:14:04.037Z","slot":"midday","event":"skipped","reason":"midday_disabled","detail":"midday slot is paused (SPX_MIDDAY_ENABLED is not true)"}
+{"ts":"2026-12-18T15:30:43.993Z","slot":"morning","event":"entry_filled","optionSymbol":"SPXW261218C07240000","strike":7240,"expiration":"2026-12-18","contracts":1,"entryPrice":23.4,"totalCost":2340,"underlyingPrice":7252.05,"targetStrike":7242.05,"clientOrderId":"7848ee7ac04247fb862712ef4f23bfa7"}
+{"ts":"2026-12-18T15:32:18.788Z","slot":"morning","event":"exit_filled","optionSymbol":"SPXW261218C07240000","reason":"stop_loss","contracts":1,"entryPrice":23.4,"exitPrice":17.3,"realizedPnl":-610,"pctReturn":-26.07}
+{"ts":"2026-12-18T15:32:18.788Z","slot":"midday","event":"skipped","reason":"midday_disabled","detail":"midday slot is paused (SPX_MIDDAY_ENABLED is not true)"}

@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "entered": true,
-  "optionSymbol": "SPXW261217C07120000",
-  "strike": 7120,
+  "optionSymbol": "SPXW261218C07240000",
+  "strike": 7240,
   "contracts": 1,
-  "entryPrice": 22.5,
-  "exitPrice": 44.2,
-  "exitReason": "trailing_stop",
-  "realizedPnl": 2170
+  "entryPrice": 23.4,
+  "exitPrice": 17.3,
+  "exitReason": "stop_loss",
+  "realizedPnl": -610
 }
